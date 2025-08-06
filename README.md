@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Zach Craven!
-
+<!--
 I'm currently a masters student at MSU Bozeman, passinate about learning to build scalable web applications and contributing to open-source projects.
 
 ![Profile Banner](https://via.placeholder.com/1200x200.png?text=Zach's+Profile)
@@ -27,5 +27,7 @@ I'm currently a masters student at MSU Bozeman, passinate about learning to buil
 - 📧 Email: zachariah.craven@gmail.com
 - 🌐 [Portfolio](https://zachariah.com)
 - 🐦 [X Profile](https://x.com/zachariah)
+
+-->
 
 Feel free to explore my repositories and reach out if you'd like to collaborate!
